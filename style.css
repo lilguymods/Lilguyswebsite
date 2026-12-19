@@ -79,3 +79,28 @@ html, body
 {
     min-height: 100vh;
 }
+
+.buttoninfo
+{
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 999;
+   width: 25%;
+   height: 23px;
+}
+
+.buttoninfo2
+{
+   position: fixed;
+   top: 0;
+   left: 150px;
+   z-index: 999;
+   width: 25%;
+   height: 23px;
+}
+
+.middleitems
+{
+    align-items: center;
+}
