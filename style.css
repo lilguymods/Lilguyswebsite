@@ -69,3 +69,8 @@
     right: 0;
     font-size: 15px;
 }
+
+html, body
+{
+    cursor: url('cursor.png'), auto;
+}
