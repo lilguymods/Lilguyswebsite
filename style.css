@@ -70,7 +70,12 @@
     font-size: 15px;
 }
 
-* html, body
+html ,body, *
 {
     cursor: url('cursor.png') 0 0 , auto !important;
+}
+
+html, body
+{
+    min-height: 100vh;
 }
