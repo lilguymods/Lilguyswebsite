@@ -1,0 +1,71 @@
+@font-face
+{
+    font-family: comicsans;
+    src: url(Ldfcomicsanslight-6dZo.ttf);
+}
+
+.comicsansfont
+{
+    font-family: comicsans, sans-serif;
+}
+
+.colorblack
+{
+    color: black;
+}
+
+.colorwhite
+{
+    color: white;
+}
+
+.center-text
+{
+    text-align: center;
+}
+
+.bgcolorblack
+{
+    background-color: black;
+}
+
+.fontsizesmall
+{
+    font-size: 25px;
+}
+
+.roundbutton
+{
+    border-radius: 9px;
+    border: 2px solid white;
+}
+
+.colorred
+{
+    color: red;
+}
+
+.coloryellow
+{
+    color: yellow;
+}
+
+.colorpurple
+{
+    color: rgb(55, 0, 128);
+}
+
+.wrapper
+{
+    text-align: center;
+}
+
+.bottomtext
+{
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    font-size: 15px;
+}
